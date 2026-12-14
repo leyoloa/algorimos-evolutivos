@@ -1,0 +1,8 @@
+﻿producto,cantidad,precio,costo,ganancia_unitaria,ganancia_total
+Cafe americano,15,30.0,10.0,20.0,300.0
+Capuchino,15,45.0,18.0,27.0,405.0
+Cafe latte,0,42.0,16.0,26.0,0.0
+Sandwich,14,55.0,25.0,30.0,420.0
+Galletas,14,20.0,8.0,12.0,168.0
+Chocolate,4,40.0,15.0,25.0,100.0
+Chocolate caliente,6,40.0,15.0,25.0,150.0
